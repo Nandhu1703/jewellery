@@ -1,0 +1,324 @@
+/* General body and container styling */
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Top promotional banner */
+.top-banner {
+    background-color: #8c1e28;
+    color: white;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: #fff !important;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-brand-text {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #8c1e28;
+}
+
+.nav-link {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 10px;
+    color: #000 !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #8c1e28 !important;
+}
+
+.form-control {
+    border-right: none;
+    border-color: #ced4da;
+    border-radius: 5px 0 0 5px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #8c1e28;
+}
+
+.btn-outline-secondary {
+    border-color: #ced4da;
+    border-left: none;
+    color: #6c757d;
+    background-color: #fff;
+    border-radius: 0 5px 5px 0;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #f0f0f0;
+    color: #8c1e28;
+}
+
+.nav-icon {
+    font-size: 1.2rem;
+    color: #000;
+}
+
+.nav-icon:hover {
+    color: #8c1e28;
+}
+
+/* Product Card Styling */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-container {
+    position: relative;
+}
+
+.card-img-top {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-title {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(255, 255, 255, 0.7);
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+.btn-primary {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.btn-secondary {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #f0f0f0;
+}
+/* Custom CSS for product cards and footer */
+
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Product Card Styling */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.bulk-order {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.bulk-order:hover {
+    background-color:brown;
+}
+
+/* Footer Styling */
+/* Custom CSS for product cards and footer */
+
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Product Card Styling */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.bulk-order {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.bulk-order:hover {
+    background-color: #f0f0f0;
+}
+
+/* Footer Styling */
+/* General body and container styling */
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Product Card Styling */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.bulk-order {
+    background-color: #fff;
+    border: 1px solid #000;
+    color: #000;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.bulk-order:hover {
+    background-color: #f0f0f0;
+}
+
+.footer {
+      background-color: #660000;
+      color: white;
+      padding: 30px 20px;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+    }
+    .footer i {
+      margin-right: 10px;
+    }
+  

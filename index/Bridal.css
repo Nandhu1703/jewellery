@@ -1,0 +1,175 @@
+/* General body and container styling */
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Top promotional banner */
+.top-banner {
+    background-color: #8c1e28;
+    color: white;
+    font-size: 0.9em;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Navbar styling */
+.navbar {
+    height:100px;
+    background-color: #fff !important;
+    border-bottom: 1px solid red;
+    font-size:12px;
+
+}
+
+.navbar-brand-text {
+    font: size 5px;;
+    font-weight: bold;
+    color: #8c1e28;
+    margin-bottom: auto;
+}
+
+.nav-link {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 10px;
+    color: #000 !important;
+}
+
+.nav-link.active,
+.nav-link:hover {
+    color: #8c1e28 !important;
+}
+
+.form-control {
+    border-right: none;
+    border-color: #ced4da;
+    border-radius: 5px 0 0 5px;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: #8c1e28;
+}
+
+.btn-outline-secondary {
+    border-color: #ced4da;
+    border-left: none;
+    color: #6c757d;
+    background-color: #fff;
+    border-radius: 0 5px 5px 0;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #f0f0f0;
+    color: #8c1e28;
+}
+
+.nav-icon {
+    font-size:0.9rem;
+    color: #000;
+}
+
+.nav-icon:hover {
+    color: #8c1e28;
+}
+
+body {
+    background-color: #f8f9fa; /* Light grey background */
+}
+
+/* Product Card Styling */
+.product-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgb(223, 17, 51);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.add-to-cart {
+    background-color: #000;
+    border: 1px solid #000;
+    color: #fff;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.bulk-order {
+    background-color: #fff;
+    border: 1px solid #000;
+    color:black;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.bulk-order:hover {
+    background-color: #f0f0f0;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #8c1e28;
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    color:white;
+}
+
+.footer-logo {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.footer-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.footer-links li a {
+    color: #fff;
+    text-decoration: none;
+    line-height: 2;
+    transition: color 0.3s;
+}
+
+.footer-links li a:hover {
+    color: #e9ecef;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #ccc;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    padding-top: 20px;
+    color:white;
+}

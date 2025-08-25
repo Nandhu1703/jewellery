@@ -1,0 +1,39 @@
+body {
+      font-family: Arial, sans-serif;
+    }
+    .navbar {
+      background-color: white;
+    }
+    .top-banner {
+      background-color: #7d0d0d;
+      color: white;
+      text-align: center;
+      padding: 5px;
+    }
+    .bg-danger{
+      background-image:url('jewell\ bg2.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-color: #7d0d0d;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .map{
+        height:450px;
+        width:450px;
+    }
+    .footer {
+      background-color: #660000;
+      color: white;
+      padding: 30px 20px;
+    }
+    .footer a {
+      color: white;
+      text-decoration: none;
+    }
+    .footer i {
+      margin-right: 10px;
+    }
+  
